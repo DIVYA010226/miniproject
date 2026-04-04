@@ -1,0 +1,18 @@
+/* Global reset — main theme lives in App.css */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: #080c12;
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  padding: 0;
+  text-align: left;
+}
